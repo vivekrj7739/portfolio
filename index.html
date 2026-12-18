@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Vivek Raj, a Web Developer and CSE student focused on building responsive and professional digital experiences.">
+    <meta name="theme-color" content="#2563eb">
+    <title>Vivek Raj | Web Developer & CSE Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <div class="logo">
+                <a href="#home">Vivek Raj</a>
+            </div>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="Vivek_Raj_Resume.pdf" class="resume-link" download>Resume</a>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero section">
+            <div class="container hero-content reveal">
+                <p class="eyebrow">Hello, I'm</p>
+                <h1>Vivek Raj</h1>
+                <p class="typing-wrap">
+                    <span class="typing-prefix">I am</span>
+                    <span class="typing-text" aria-live="polite"></span>
+                </p>
+                <h2>Web Developer & CSE Student</h2>
+                <p class="hero-description">
+                    I build modern, responsive, and user-friendly digital experiences with a passion for clean code,
+                    problem solving, and impactful design.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    <a href="Vivek_Raj_Resume.pdf" class="btn btn-tertiary" download>Download Resume</a>
+                </div>
+
+                <div class="social-row" aria-label="Social media links">
+                    <a href="https://github.com/vivekrj7739" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><span class="brand-icon github">GH</span>GitHub</a>
+                    <a href="https://www.linkedin.com/in/vivek-raj-7739" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><span class="brand-icon linkedin">in</span>LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="container about-grid reveal">
+                <div class="profile-card">
+                    <div class="profile-photo" aria-label="Profile photo">
+                        <img src="Profile-photo.png" alt="Vivek Raj profile photo">
+                    </div>
+
+                    <div class="profile-meta">
+                        <div class="info-chip">
+                            <span>Education</span>
+                            <strong>B.Tech CSE</strong>
+                        </div>
+                        <div class="info-chip">
+                            <span>Role</span>
+                            <strong>Web Developer</strong>
+                        </div>
+                        <div class="info-chip">
+                            <span>Interests</span>
+                            <strong>Web Dev, DSA, Data Analytics</strong>
+                        </div>
+                        <div class="info-chip">
+                            <span>Location</span>
+                            <strong>Nalanda, India</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-copy">
+                    <p class="section-tag">About Me</p>
+                    <h2>Building modern and practical digital solutions.</h2>
+                    <p>
+                        I am a Computer Science and Engineering student passionate about web development, data analytics,
+                        and software engineering. I enjoy turning ideas into clean, responsive, and user-friendly products
+                        that make an impact.
+                    </p>
+                    <p>
+                        My focus is on continuous learning, improving problem-solving skills, and building strong technical foundations
+                        through projects, internships, and hands-on development work.
+                    </p>
+
+                    <div class="quick-facts">
+                        <div class="fact-card">
+                            <span class="fact-label">Education</span>
+                            <strong>Diploma in CSE</strong>
+                        </div>
+                        <div class="fact-card">
+                            <span class="fact-label">Career Goal</span>
+                            <strong>Software Developer</strong>
+                        </div>
+                        <div class="fact-card">
+                            <span class="fact-label">Currently Learning</span>
+                            <strong>React, Python, DSA</strong>
+                        </div>
+                    </div>
+
+                    <div class="education-block">
+                        <h3>Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-period">2024 - 2027</span>
+                                    <h4>Diploma in Computer Science & Engineering</h4>
+                                    <p>Computer Science & Engineering</p>
+                                    <small>Expected Completion: 2027</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills">
+            <div class="container reveal">
+                <p class="section-tag">My Skills</p>
+                <h2>Technologies I Work With</h2>
+                <p class="section-intro">
+                    I continue to build my foundation in web development, programming, and data-driven problem solving.
+                </p>
+
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card" data-progress="90">
+                            <div class="skill-header">
+                                <div class="skill-icon">🌐</div>
+                                <span>90%</span>
+                            </div>
+                            <h4>HTML</h4>
+                            <div class="progress-bar"><span></span></div>
+                        </div>
+                        <div class="skill-card" data-progress="85">
+                            <div class="skill-header">
+                                <div class="skill-icon">🎨</div>
+                                <span>85%</span>
+                            </div>
+                            <h4>CSS</h4>
+                            <div class="progress-bar"><span></span></div>
+                        </div>
+                        <div class="skill-card" data-progress="82">
+                            <div class="skill-header">
+                                <div class="skill-icon">⚙️</div>
+                                <span>82%</span>
+                            </div>
+                            <h4>JavaScript</h4>
+                            <div class="progress-bar"><span></span></div>
+                        </div>
+                        <div class="skill-card" data-progress="70">
+                            <div class="skill-header">
+                                <div class="skill-icon">⚛️</div>
+                                <span>70%</span>
+                            </div>
+                            <h4>React.js</h4>
+                            <div class="progress-bar"><span></span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Programming</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card" data-progress="88">
+                            <div class="skill-header">
+                                <div class="skill-icon">🐍</div>
+                                <span>88%</span>
+                            </div>
+                            <h4>Python</h4>
+                            <div class="progress-bar"><span></span></div>
+                        </div>
+                        <div class="skill-card" data-progress="78">
+                            <div class="skill-header">
+                                <div class="skill-icon">🧠</div>
+                                <span>78%</span>
+                            </div>
+                            <h4>DSA</h4>
+                            <div class="progress-bar"><span></span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Database</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card" data-progress="75">
+                            <div class="skill-header">
+                                <div class="skill-icon">🗃️</div>
+                                <span>75%</span>
+                            </div>
+                            <h4>SQL</h4>
+                            <div class="progress-bar"><span></span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card" data-progress="80">
+                            <div class="skill-header">
+                                <div class="skill-icon">🧰</div>
+                                <span>80%</span>
+                            </div>
+                            <h4>Git & GitHub</h4>
+                            <div class="progress-bar"><span></span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Core Concepts</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card" data-progress="74">
+                            <div class="skill-header">
+                                <div class="skill-icon">📊</div>
+                                <span>74%</span>
+                            </div>
+                            <h4>Data Analytics</h4>
+                            <div class="progress-bar"><span></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects">
+            <div class="container reveal">
+                <p class="section-tag">My Projects</p>
+                <h2>Selected Work</h2>
+                <p class="section-intro">
+                    A few project examples focused on user experience, practical problem solving, and real-world functionality.
+                </p>
+
+                <div class="project-filters" aria-label="Project filters">
+                    <button class="filter-btn active" type="button" data-filter="all">All</button>
+                    <button class="filter-btn" type="button" data-filter="web-development">Web Development</button>
+                    <button class="filter-btn" type="button" data-filter="data-analytics">Data Analytics</button>
+                    <button class="filter-btn" type="button" data-filter="javascript">JavaScript</button>
+                    <button class="filter-btn" type="button" data-filter="full-stack">Full Stack</button>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card" data-category="web-development full-stack javascript">
+                        <div class="project-image" aria-label="Smart E-Commerce Marketplace project placeholder">
+                            <span>Project Image</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span>Web Development</span>
+                                <span>Full Stack</span>
+                            </div>
+                            <h3>Smart E-Commerce Marketplace</h3>
+                            <p>
+                                Designed a full-stack marketplace concept that helps users browse products, filter results,
+                                manage cart items, and complete secure transactions in a seamless workflow.
+                            </p>
+                            <div class="project-section">
+                                <strong>Problem Solved</strong>
+                                <p>Reduced friction in online shopping by improving product discovery and user flow.</p>
+                            </div>
+                            <div class="project-section">
+                                <strong>Key Features</strong>
+                                <ul>
+                                    <li>Product search and filtering</li>
+                                    <li>Wishlist and cart management</li>
+                                    <li>User authentication flow</li>
+                                </ul>
+                            </div>
+                            <div class="tech-list">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                                <span>Express</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://example.com/smart-ecommerce-demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                                <a href="https://github.com/vivekrj7739" target="_blank" rel="noopener noreferrer" class="secondary">GitHub</a>
+                                <button type="button" class="ghost-btn">View Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web-development javascript">
+                        <div class="project-image" aria-label="Portfolio Website project placeholder">
+                            <span>Project Image</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span>Web Development</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <h3>Portfolio Website</h3>
+                            <p>
+                                Built a personal portfolio to showcase experience, projects, education, and contact details in a clean,
+                                professional format for internship and career opportunities.
+                            </p>
+                            <div class="project-section">
+                                <strong>Problem Solved</strong>
+                                <p>Created a focused digital identity that communicates technical skills clearly and professionally.</p>
+                            </div>
+                            <div class="project-section">
+                                <strong>Key Features</strong>
+                                <ul>
+                                    <li>Responsive design</li>
+                                    <li>Modern landing page</li>
+                                    <li>Project showcase and contact form</li>
+                                </ul>
+                            </div>
+                            <div class="tech-list">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://example.com/portfolio-demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                                <a href="https://github.com/vivekrj7739" target="_blank" rel="noopener noreferrer" class="secondary">GitHub</a>
+                                <button type="button" class="ghost-btn">View Details</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web-development javascript">
+                        <div class="project-image">
+                            <img src="best-friend-preview.png" alt="Best Friend interactive Friendship Day website preview">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span>Web Development</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <h3>Best Friend Interactive Experience</h3>
+                            <p>
+                                Built an interactive Friendship Day experience with a playful interface, animated moments,
+                                and a responsive layout using core web technologies.
+                            </p>
+                            <div class="project-section">
+                                <strong>Problem Solved</strong>
+                                <p>Created a memorable and personal way to share a Friendship Day message online.</p>
+                            </div>
+                            <div class="project-section">
+                                <strong>Key Features</strong>
+                                <ul>
+                                    <li>Interactive celebration experience</li>
+                                    <li>Animated visual elements</li>
+                                    <li>Responsive design for mobile and desktop</li>
+                                </ul>
+                            </div>
+                            <div class="tech-list">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/vivekrj7739/Best-friend-" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="data-analytics javascript">
+                        <div class="project-image" aria-label="Data Analytics Dashboard project placeholder">
+                            <span>Project Image</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span>Data Analytics</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <h3>Data Analytics Dashboard</h3>
+                            <p>
+                                Created an interactive dashboard to analyze business or project data with clear insights, metrics,
+                                and visual reporting for decision-making support.
+                            </p>
+                            <div class="project-section">
+                                <strong>Problem Solved</strong>
+                                <p>Turned raw datasets into readable trends and performance metrics for better understanding.</p>
+                            </div>
+                            <div class="project-section">
+                                <strong>Key Features</strong>
+                                <ul>
+                                    <li>Insight-driven visual layout</li>
+                                    <li>KPI cards and charts</li>
+                                    <li>Analytics-style reporting</li>
+                                </ul>
+                            </div>
+                            <div class="tech-list">
+                                <span>Python</span>
+                                <span>SQL</span>
+                                <span>Excel</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://example.com/analytics-demo" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                                <a href="https://github.com/vivekrj7739" target="_blank" rel="noopener noreferrer" class="secondary">GitHub</a>
+                                <button type="button" class="ghost-btn">View Details</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section experience">
+            <div class="container reveal">
+                <p class="section-tag">Experience</p>
+                <h2>Internship & Learning Journey</h2>
+                <div class="timeline experience-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card-panel">
+                            <span class="timeline-period">2025 - Present</span>
+                            <h3>Web Development Intern</h3>
+                            <h4>Open Learning Initiative</h4>
+                            <ul>
+                                <li>Built responsive pages and improved UI consistency across project work.</li>
+                                <li>Worked on front-end implementation and smooth interaction design.</li>
+                                <li>Improved problem solving and project-based learning through practical tasks.</li>
+                            </ul>
+                            <div class="tech-list">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="https://example.com/internship-certificate" target="_blank" rel="noopener noreferrer" class="inline-link">Certificate Link</a>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card-panel">
+                            <span class="timeline-period">2024 - 2025</span>
+                            <h3>Freelance Frontend Practice</h3>
+                            <h4>Self-Learning & Practice Projects</h4>
+                            <ul>
+                                <li>Built small web interfaces and portfolio-style landing pages.</li>
+                                <li>Explored UI polishing, accessibility, and mobile responsiveness.</li>
+                                <li>Practiced front-end architecture and meaningful user interactions.</li>
+                            </ul>
+                            <div class="tech-list">
+                                <span>Responsive Design</span>
+                                <span>UX Basics</span>
+                                <span>GitHub</span>
+                            </div>
+                            <a href="https://example.com/freelance-certificate" target="_blank" rel="noopener noreferrer" class="inline-link">Certificate Link</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="section certifications">
+            <div class="container reveal">
+                <p class="section-tag">Certifications</p>
+                <h2>Professional Learning</h2>
+                <div class="cert-grid">
+                    <article class="cert-card card-panel">
+                        <span class="cert-badge">Web Development</span>
+                        <h3>Frontend Fundamentals</h3>
+                        <p class="cert-meta">Platform: Coursera</p>
+                        <p class="cert-meta">Date: 2025</p>
+                        <div class="tech-list">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://example.com/certificate-1" target="_blank" rel="noopener noreferrer" class="btn btn-small">View Certificate</a>
+                    </article>
+
+                    <article class="cert-card card-panel">
+                        <span class="cert-badge">Python</span>
+                        <h3>Python for Beginners</h3>
+                        <p class="cert-meta">Platform: Skillrack</p>
+                        <p class="cert-meta">Date: 2025</p>
+                        <div class="tech-list">
+                            <span>Python</span>
+                            <span>Logic</span>
+                            <span>Scripting</span>
+                        </div>
+                        <a href="https://example.com/certificate-2" target="_blank" rel="noopener noreferrer" class="btn btn-small">View Certificate</a>
+                    </article>
+
+                    <article class="cert-card card-panel">
+                        <span class="cert-badge">Data Analytics</span>
+                        <h3>Data Analysis Essentials</h3>
+                        <p class="cert-meta">Platform: Udemy</p>
+                        <p class="cert-meta">Date: 2025</p>
+                        <div class="tech-list">
+                            <span>SQL</span>
+                            <span>Excel</span>
+                            <span>Analytics</span>
+                        </div>
+                        <a href="https://example.com/certificate-3" target="_blank" rel="noopener noreferrer" class="btn btn-small">View Certificate</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="section achievements">
+            <div class="container reveal">
+                <p class="section-tag">Achievements</p>
+                <h2>Milestones & Results</h2>
+                <div class="stats-grid">
+                    <div class="stat-card card-panel">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">+ Projects</span>
+                    </div>
+                    <div class="stat-card card-panel">
+                        <span class="stat-number" data-target="8">0</span>
+                        <span class="stat-label">+ Skills</span>
+                    </div>
+                    <div class="stat-card card-panel">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label">+ Certifications</span>
+                    </div>
+                    <div class="stat-card card-panel">
+                        <span class="stat-number" data-target="100">0</span>
+                        <span class="stat-label">+ Coding Problems</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="coding-profiles" class="section coding-profiles">
+            <div class="container reveal">
+                <p class="section-tag">Coding Profiles</p>
+                <h2>Practice & Community Work</h2>
+                <div class="profile-grid">
+                    <div class="platform-card card-panel">
+                        <div class="platform-icon app-badge github">GH</div>
+                        <h3>GitHub</h3>
+                        <p>Projects, code experiments, and learning repositories.</p>
+                        <a href="https://github.com/vivekrj7739" target="_blank" rel="noopener noreferrer">Visit Profile</a>
+                    </div>
+                    <div class="platform-card card-panel">
+                        <div class="platform-icon app-badge gfg">GFG</div>
+                        <h3>GeeksforGeeks</h3>
+                        <p>Problem solving practice and interview preparation.</p>
+                        <a href="https://example.com/geeksforgeeks" target="_blank" rel="noopener noreferrer">Visit Profile</a>
+                    </div>
+                    <div class="platform-card card-panel">
+                        <div class="platform-icon app-badge leetcode">LC</div>
+                        <h3>LeetCode</h3>
+                        <p>Daily coding challenges and algorithmic problem solving.</p>
+                        <a href="https://example.com/leetcode" target="_blank" rel="noopener noreferrer">Visit Profile</a>
+                    </div>
+                    <div class="platform-card card-panel">
+                        <div class="platform-icon app-badge hackerrank">HR</div>
+                        <h3>HackerRank</h3>
+                        <p>Practice in logic, coding, and professional skill tasks.</p>
+                        <a href="https://example.com/hackerrank" target="_blank" rel="noopener noreferrer">Visit Profile</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resume" class="section resume">
+            <div class="container resume-box reveal">
+                <div>
+                    <p class="section-tag">Resume</p>
+                    <h2>Available for internships and opportunities.</h2>
+                    <p>
+                        I am actively building my portfolio and technical skills while preparing for internship and placement opportunities.
+                    </p>
+                </div>
+                <div class="resume-actions">
+                    <a href="Vivek_Raj_Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View Resume</a>
+                    <a href="Vivek_Raj_Resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="container contact-grid reveal">
+                <div class="contact-info card-panel">
+                    <p class="section-tag">Contact</p>
+                    <h2>Let's connect</h2>
+                    <div class="contact-item">
+                        <span>📧</span>
+                        <div>
+                            <h3>Email</h3>
+                            <a href="mailto:vivekrj7739@gmail.com">vivekrj7739@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span>📱</span>
+                        <div>
+                            <h3>Phone</h3>
+                            <a href="tel:+917258060984">+91 72580 60984</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Nalanda, India</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/vivekrj7739" target="_blank" rel="noopener noreferrer"><span class="brand-icon github small">GH</span>GitHub</a>
+                        <a href="https://www.linkedin.com/in/vivek-raj-910683428/" target="_blank" rel="noopener noreferrer"><span class="brand-icon linkedin small">in</span>LinkedIn</a>
+                        <a href="https://www.instagram.com/the.vivek_._raj" target="_blank" rel="noopener noreferrer"><span class="brand-icon instagram small">◎</span>Instagram</a>
+                        <a href="https://geeksforgeeks.org/profile/xflash" target="_blank" rel="noopener noreferrer"><span class="brand-icon gfg small">G</span>GeeksforGeeks</a>
+                        <a href="https://example.com/leetcode" target="_blank" rel="noopener noreferrer"><span class="brand-icon leetcode small">LC</span>LeetCode</a>
+                        <a href="https://example.com/hackerrank" target="_blank" rel="noopener noreferrer"><span class="brand-icon hackerrank small">HR</span>HackerRank</a>
+                    </div>
+                </div>
+
+                <div class="contact-form card-panel">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                        <p class="form-status" id="formStatus" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <h3>Vivek Raj</h3>
+                <p>
+                    CSE student and web developer focused on building clean, responsive, and practical digital experiences.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Connect</h3>
+                <a href="https://github.com/vivekrj7739" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/vivek-raj-7739" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.instagram.com/the.vivek_._raj" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© 2026 Vivek Raj. All rights reserved.</p>
+            <p>Made with HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
